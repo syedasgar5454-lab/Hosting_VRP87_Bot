@@ -80,7 +80,7 @@ CE_SKULL = '<tg-emoji emoji-id="6035142758480482309">💀</tg-emoji>'
 CE_GLOBE = '<tg-emoji emoji-id="6028126693179264852">🌐</tg-emoji>'
 
 # ==================== CONFIG ====================
-TOKEN = os.environ['9208230647:AAGa9wt0YvwCtBnkdmyPxWw_UhzfV6K-mtY']
+TOKEN = os.environ['BOT_TOKEN']
 OWNER_ID = 7097654045
 ADMIN_IDS = {7097654045}
 
